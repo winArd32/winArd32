@@ -1,4 +1,6 @@
-## Hi there 👋
+## 👋 Hi...
+
+![Helloword](/img/Screenshot%202025-12-05%20at%2018.29.54.png)
 
 <!--
 **winArd32/winArd32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +16,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🌱 I’m currently learning **JavaScript.**
+- 😬 😬 😬 😬
